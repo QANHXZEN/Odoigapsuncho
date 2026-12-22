@@ -1,0 +1,19 @@
+{
+  "name": "giathinhzzz-sunwin-ai",
+  "version": "9.0.0",
+  "description": "Hệ thống API AI dự đoán với 100+ mẫu cầu và học máy nâng cao",
+  "type": "module",
+  "main": "api.js",
+  "scripts": {
+    "start": "node api.js",
+    "dev": "node --watch api.js"
+  },
+  "dependencies": {
+    "@fastify/cors": "^10.0.0",
+    "fastify": "^5.0.0",
+    "ws": "^8.18.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
